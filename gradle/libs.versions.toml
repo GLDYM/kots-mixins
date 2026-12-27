@@ -11,6 +11,10 @@ jei = "19.27.0.340"
 artifacts = "13.2.5"
 tweakerge = "0.4.3+mc1.21.1"
 create-railways-navigator = "rlsRwxq3" #"neoforge-1.21.1-beta-0.10.0-C6"
+create = "6.0.10+mc1.21.1"
+beyonddimensions = "0.7.30-1.21.1-neoforge"
+e33chat = "NeoForge-1.21.1-2.4.17"
+ponder = "1.0.92+mc1.21.1"
 
 # Gradle plugin
 neoforge-moddev = "2.0.148"
@@ -24,6 +28,10 @@ jei = { group = "mezz.jei", name = "jei-1.21.1-neoforge", version.ref = "jei" }
 artifacts = { group = "maven.modrinth", name = "artifacts", version.ref = "artifacts" }
 tweakerge = { group = "maven.modrinth", name = "tweakerge", version.ref = "tweakerge" }
 create-railways-navigator = { group = "maven.modrinth", name = "create-railways-navigator", version.ref = "create-railways-navigator" }
+create = { group = "maven.modrinth", name = "create", version.ref = "create" }
+beyonddimensions = { group = "maven.modrinth", name = "beyonddimensions", version.ref = "beyonddimensions" }
+e33chat = { group = "maven.modrinth", name = "e33chat", version.ref = "e33chat" }
+ponder = { group = "net.createmod.ponder", name = "ponder-neoforge", version.ref = "ponder" }
 
 
 [plugins]

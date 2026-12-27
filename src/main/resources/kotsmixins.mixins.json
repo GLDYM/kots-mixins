@@ -5,10 +5,12 @@
   "compatibilityLevel": "JAVA_17",
   "plugin": "org.kots.kotsmixins.mixin.MixinConfigPlugin",
   "mixins": [
+    "mod.create.PackagerBlockEntityMixin"
   ],
   "client": [
     "mod.tweakerge.MiscUtilsMixin",
-    "mod.tweakerge.WorldLoadListenerMixin"
+    "mod.tweakerge.WorldLoadListenerMixin",
+    "mod.e33chat.AnimatedImageLoaderMixin"
   ],
   "server": [
   ]

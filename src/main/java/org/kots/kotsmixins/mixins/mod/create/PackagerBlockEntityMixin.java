@@ -37,7 +37,7 @@ public abstract class PackagerBlockEntityMixin {
 
     @Inject(method = "isTargetingSameInventory", at = @At("HEAD"), remap = false, cancellable = true)
     private void kotsmixins$sameBdNet(IdentifiedInventory inventory, CallbackInfoReturnable<Boolean> cir) {
-        if (!ConfigManager.getCommon().createBeyondStockFix || inventory == null)
+        if (!ConfigManager.getServer().createBeyondStockFix || inventory == null)
             return;
 
         IItemHandler mine = ((PackagerBlockEntity) (Object) this).targetInventory.getInventory();
